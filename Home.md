@@ -19,8 +19,8 @@ Before starting:
 ## Project resources
 
 - [DeepLoc 2.0 dataset](https://services.healthtech.dtu.dk/services/DeepLoc-2.0/)
-- [ESM-2](https://huggingface.co/facebook/esm2_t33_650M_UR50D)]
-- [ProtT5](https://huggingface.co/Rostlab/prot_t5_xl_uniref50)]
+- [ESM-2](https://huggingface.co/facebook/esm2_t33_650M_UR50D)
+- [ProtT5](https://huggingface.co/Rostlab/prot_t5_xl_uniref50)
 - [HPC documentation](https://ailb-hpc.ing.unimore.it/coldfront/documentation)
 
 All project instructions and technical details are provided in this Wiki.
