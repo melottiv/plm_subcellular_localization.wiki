@@ -14,7 +14,7 @@ Before starting:
    export HF_HUB_OFFLINE=1
    ```
 
-3. **Project guidelines:** Read the [Project Requirements](https://github.com/melottiv/plm_subcellular_localization/wiki/Home/Project-Requirements) and follow the instructions in the other Wiki pages.
+3. **Project guidelines:** Read the [Project Requirements](https://github.com/melottiv/plm_subcellular_localization/wiki/Project-Requirements) and follow the instructions in the other Wiki pages.
 
 ## Project resources
 
