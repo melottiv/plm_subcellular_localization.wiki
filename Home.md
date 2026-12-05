@@ -14,13 +14,13 @@ Before starting:
    export HF_HUB_OFFLINE=1
    ```
 
-3. **Project guidelines:** Read the [Project Requirements](https://github.com/melottiv/plm_subcellular_localization/wiki/Home/Project-Requirements)(Project-Requirements) and follow the instructions in the other Wiki pages.
+3. **Project guidelines:** Read the [Project Requirements](https://github.com/melottiv/plm_subcellular_localization/wiki/Home/Project-Requirements) and follow the instructions in the other Wiki pages.
 
 ## Project resources
 
 - [DeepLoc 2.0 dataset](https://services.healthtech.dtu.dk/services/DeepLoc-2.0/)
 - [ESM-2](https://huggingface.co/facebook/esm2_t33_650M_UR50D)]
 - [ProtT5](https://huggingface.co/Rostlab/prot_t5_xl_uniref50)]
-- [[HPC documentation](https://ailb-hpc.ing.unimore.it/coldfront/documentation)](https://ailb-hpc.ing.unimore.it/coldfront/documentation)
+- [HPC documentation](https://ailb-hpc.ing.unimore.it/coldfront/documentation)
 
 All project instructions and technical details are provided in this Wiki.
