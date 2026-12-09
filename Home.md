@@ -3,11 +3,9 @@
 This project focuses on predicting protein subcellular localization using traditional sequence features and protein language model (PLM) embeddings (ESM-2 and ProtT5).
 
 ## Getting started
-
-Before starting:
-
-1. **HPC access:** Complete the [HPC onboarding](https://ailb-hpc.ing.unimore.it/coldfront/onboard). Use the SLURM account `ai4bio2026` when submitting jobs.
-2. **PLM cache:** Set the following environment variables in your SLURM scripts to use the shared model cache:
+1. **HPC access**: Complete the [HPC onboarding](https://ailb-hpc.ing.unimore.it/coldfront/onboard).
+2. **Course enrollment**: Log in to [ColdFront](https://ailb-hpc.ing.unimore.it/coldfront/), go to Course Enrollment and select AI for Bioinformatics. This grants access to the Unix group ai4bio2026, the shared directory /work/ai4bio2026 and the corresponding SLURM account.
+3. **PLM cache:** Set the following environment variables in your SLURM scripts to use the shared model cache:
 
    ```bash
    export HF_HUB_CACHE=/work/h2020deciderficarra_shared/cache_plm
