@@ -8,7 +8,7 @@ This project focuses on predicting protein subcellular localization using tradit
 3. **PLM cache:** Set the following environment variables in your SLURM scripts to use the shared model cache:
 
    ```bash
-   export HF_HUB_CACHE=/work/h2020deciderficarra_shared/cache_plm
+   export HF_HUB_CACHE=/work/ai4bio2026/cache_plm
    export HF_HUB_OFFLINE=1
    ```
 
